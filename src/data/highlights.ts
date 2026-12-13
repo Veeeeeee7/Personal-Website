@@ -31,10 +31,10 @@ export const highlights: Highlight[] = [
     {
         title: "CCQ: A Multi-State Child Care Quality Dataset to Support AI for Children’s Health Research",
         authors:
-            "Victor Li, Yuzhang Xie, Ziwei Dong, Wenjing Ma, Carl Yang, Jinbing Bai, Huiwen Xu, Jiaying Lu",
+            "Victor Li, Yuzhang Xie, Ziwei Dong, Qingyang Zhu, Wenjing Ma, Carl Yang, Jinbing Bai, Huiwen Xu, Jiaying Lu",
         meta: "arXiv",
         status: "preprint",
-        blurb: "A de-identified dataset of 64,479 child care providers across 12 U.S. states, curated from state QRIS portals by an LLM pipeline and released on Hugging Face, with within-state and leave-one-state-out benchmarks over tabular models and language models.",
+        blurb: "A de-identified dataset of 59,372 child care providers across 12 U.S. states, curated from state QRIS portals by an LLM pipeline and released on Hugging Face, with within-state and leave-one-state-out benchmarks over tabular models and language models.",
         href: "https://arxiv.org/abs/2610.05863",
     },
     {
@@ -60,8 +60,8 @@ export const highlights: Highlight[] = [
         authors: "Victor Li, Sixing Wu, Shengpu Tang",
         meta: "PSB '27",
         status: "published",
-        // Proceedings aren't out yet — add the DOI as href once they are.
         blurb: "An empirical study of how consistently Set-Valued Policies and Dead-End Discovery agree on clinician-in-the-loop sepsis treatment, plus a partial ordering over recommended actions. Evaluated on LifeGate and MIMIC-III.",
+        href: "https://psb.stanford.edu/psb-online/proceedings/psb27/li_v.pdf",
     },
     {
         title: "Gumbel-Based Active Sparse Mobile Crowd Sensing with Time Series Transformer",

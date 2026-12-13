@@ -14,7 +14,7 @@ const education = [
   {
     role: 'B.S. Mathematics and Computer Science',
     org: 'Emory University · Atlanta, GA',
-    when: '2024 — 2027',
+    when: 'Fall 2024 — Expected Spring 2027',
     detail: 'GPA 4.0',
   },
 ];
@@ -25,9 +25,9 @@ const experience = [
     org: 'TAIL Lab, Emory University',
     when: 'Apr 2026 — Present',
     bullets: [
-      'Proposed an evaluation protocol that scores a Type 1 diabetes digital twin by decision quality — whether its predicted glucose trajectories rank candidate insulin treatments as the real patient would (Spearman correlation, regret) — rather than by trajectory prediction accuracy (RMSE, MARD) alone.',
-      'Built the benchmark on 30 UVA/Padova (simglucose) virtual patients under 21 basal-bolus treatments, comparing MCMC, simulation-based inference, and Kalman filter twins with linear, neural, and prior baselines.',
-      'Showed the two disagree: a population-prior twin with the worst RMSE (63.6 mg/dL) ranked treatments second best (0.766 Spearman), while a neural twin with half the RMSE (32.9 mg/dL) ranked at chance (0.049), verified with Friedman and Holm-corrected Wilcoxon tests; first-author manuscript under review.',
+      'Proposed an evaluation protocol that scores a type 1 diabetes digital twin by the quality of its treatment recommendations rather than by trajectory prediction accuracy alone.',
+      'Built the benchmark on 30 UVA/Padova virtual patients under 21 basal-bolus treatments, comparing MCMC, simulation-based inference, and Kalman filter twins with linear, neural, and prior baselines.',
+      'Showed the two metrics disagree: a population-prior twin with the worst RMSE (63.6 mg/dL) ranked treatments second best (0.766 Spearman), while a neural twin with half the RMSE (32.9 mg/dL) ranked at chance (0.049).',
     ],
   },
   {
@@ -35,28 +35,30 @@ const experience = [
     org: 'Center for Data Science, Emory Nell Hodgson Woodruff School of Nursing',
     when: 'Oct 2025 — Present',
     bullets: [
-      'Built CCQ, a de-identified dataset of 64,479 child care providers (29,152 quality-rated) across 12 U.S. states, collected from state QRIS portals and released as row-aligned text and preprocessed tabular versions on Hugging Face; first-author manuscript under review.',
-      'Developed an LLM-based curation pipeline that adapts a hand-built Georgia reference to anonymize and clean the other states with open-source Qwen3 agents, verified against expert-curated ground truth.',
-      'Designed within-state and leave-one-state-out benchmarks over tabular models (LR, RF, XGBoost, TabNN, TabPFN) and language models (ModernBERT; Qwen3-4B with classification head, RAG, LoRA), scored by balanced accuracy, quadratic weighted kappa, and Elo; tree models won within-state, zero-shot transfer was near chance, and modest target-state supervision recovered most within-state performance.',
-      'Developed a causal-discovery graph (FPM + PC) and a counterfactual framework (DiCE) to prune, identify, and rank key determinants of high-quality child care in Georgia across 245 provider attributes.',
+      'Built CCQ, a de-identified dataset of 59,372 child care providers (29,073 quality-rated) across 12 U.S. states, collected from state QRIS portals and released as text and preprocessed tabular versions on Hugging Face.',
+      'Developed an LLM-based curation pipeline that automates crawling, anonymization, and cleaning of child care quality data, verified with domain experts.',
+      'Designed within-state and leave-one-state-out benchmarks over tabular models (LR, RF, XGBoost, TabNN, TabPFN) and language models (ModernBERT; Qwen3-4B with classification head, RAG, LoRA).',
     ],
   },
   {
     role: 'Elk Preservation Application',
+    href: 'https://perc-elk-detection-48336.web.app/',
     org: 'Emory Department of Computer Science',
     when: 'Jan 2026 — May 2026',
     bullets: [
-      'Architected and deployed the backend for a PERC elk-conservation web app: a PostgreSQL image-metadata database and cloud object storage (Google Cloud Run, Scheduler, Secret Manager, Cloud SQL, Storage), integrated with a Firebase-hosted React frontend for rancher wildlife-photo uploads.',
+      'Architected and deployed the backend for a PERC elk-conservation web app: a PostgreSQL image-metadata database and cloud object storage (Google Cloud Run, Secret Manager, Cloud SQL, Storage).',
+      'Integrated a Firebase-hosted React frontend, Twilio messaging, and Cloudflare email for photo uploads.',
       'Fine-tuned a ViT classification model leveraging pretrained YOLOv9 object detection to estimate elk counts from images, supporting fair compensation for elk-related land damages by environmental agencies.',
     ],
   },
   {
     role: 'Healthcare Reinforcement Learning Research',
-    org: 'TAIL Lab, Emory University',
+    org: 'TAIL Lab, Emory Department of Computer Science',
     when: 'Oct 2025 — Feb 2026',
     bullets: [
-      'Conducted an empirical study on the consistency of Set-Valued Policies and Dead-End Discovery frameworks for clinician-in-the-loop sepsis treatment on MIMIC-III, and designed a partial ordering over recommended actions that gives clinicians actionable treatment recommendations.',
-      "First-author paper accepted to the Pacific Symposium on Biocomputing (PSB '27) for publication in the proceedings and a poster presentation.",
+      'Conducted an empirical study on the consistency of Set-Valued Policies and Dead-End Discovery frameworks for clinician-in-the-loop sepsis treatment on MIMIC-III.',
+      'Designed and evaluated a partial ordering over recommended actions that gives clinicians actionable and robust treatment recommendations.',
+      "First-author paper accepted to the PSB '27 proceedings and poster presentation.",
     ],
   },
   {
@@ -64,10 +66,10 @@ const experience = [
     org: 'Summer Oxford Research Scholars, Oxford College of Emory University',
     when: 'May 2025 — Aug 2025',
     bullets: [
-      'Developed a Learned Gumbel-Based Active Sparse Mobile Crowd Sensing framework: an encoder–decoder Time Series Transformer plus a custom sensor-selection layer that samples Gumbel noise from learnable weights, reducing reconstruction error of missing data by up to 28% over standard Time Series Transformers.',
-      'Extended the framework with a patched variant that gives each patch of a sensing cycle its own selector layer, testing whether intra-cycle structure (e.g. morning, afternoon, night) improves selection.',
-      'Benchmarked both on Urban Air (437 stations, hourly) and SensorScope St-Bernard (31 sensors, two-minute); found the patched variant improves only in isolated settings, likely from lost cross-patch attention.',
-      "Published a first-author full paper and a follow-on extended abstract at IPCCC '25.",
+      'Developed a Learned Gumbel-Based Active Sparse Mobile Crowd Sensing framework using time series transformers with a custom sensor-selection layer that samples Gumbel noise from learnable weights.',
+      'Benchmarked on Urban Air (437 stations, hourly) and SensorScope St-Bernard (31 sensors, two-minute), reducing reconstruction error of missing data by up to 28% over standard time series transformers.',
+      "Published as a first-author paper and presented at IPCCC '25 (DOI: 10.1109/IPCCC66453.2025.11304689).",
+      'Developed a patched variant, published as an extended abstract (DOI: 10.1109/IPCCC66453.2025.11304635).',
     ],
   },
   {
@@ -77,7 +79,7 @@ const experience = [
     bullets: [
       'Developed an ensemble learning framework via AutoGluon, ECG-FM, FFT, and Wavelet Transform with early fusion for Chagas disease detection from 12-lead electrocardiograms.',
       'Competed as team GAIN-ECG and placed 39th in the 2025 George B. Moody PhysioNet Challenge.',
-      "Published and presented a first-author paper at CinC '25.",
+      "Published and presented a first-author paper at CinC '25 (DOI: 10.22489/CinC.2025.080).",
     ],
   },
   {
@@ -85,8 +87,8 @@ const experience = [
     org: 'Independent Research · Los Angeles, CA',
     when: 'Sep 2022 — Feb 2023',
     bullets: [
-      'Reduced item under-recommendation bias while cutting training costs in Bayesian Personalized Ranking by replacing an adversarial debiasing network with an autoencoder plus ranking post-processing.',
-      "Published as a co-author at ISCAIS '23; all four authors contributed equally.",
+      'Reduced item under-recommendation bias while reducing training costs in Bayesian Personalized Ranking by replacing an adversarial debiasing network with an autoencoder plus ranking post-processing.',
+      "Published as a co-author at ISCAIS '23 (DOI: 10.1117/12.2683667); all four authors contributed equally.",
     ],
   },
 ];
@@ -97,7 +99,7 @@ const teaching = [
     org: 'Mathematics Center, Oxford College of Emory University · Oxford, GA',
     when: 'Sep 2025 — Dec 2025',
     bullets: [
-      'Tutored undergraduates across the introductory calculus sequence (MATH 111 Calculus I, MATH 112 Calculus II) and the computer science core (CS 170/171 Introduction to Computer Science I–II, CS 253 Data Structures and Algorithms).',
+      'Tutored undergraduates in Calculus I–II, Intro to Computer Science I–II, and Data Structures and Algorithms.',
     ],
   },
 ];
@@ -168,7 +170,15 @@ const skills = [
       {
         experience.map((e) => (
           <div class="entry">
-            <h3>{e.role}</h3>
+            <h3>
+              {e.href ? (
+                <a href={e.href} target="_blank" rel="noopener">
+                  {e.role}
+                </a>
+              ) : (
+                e.role
+              )}
+            </h3>
             <span class="when">{e.when}</span>
             <span class="where">{e.org}</span>
             <ul class="bullets">
